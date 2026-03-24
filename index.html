@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔥 Promoções Imperdíveis - Achei Pra Tu</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d47a1;
+      color: white;
+      text-align: center;
+    }
+
+    .container { padding: 20px; }
+
+    img.logo { max-width: 200px; }
+
+    h1 { font-size: 2em; margin: 10px 0; }
+
+    /* PROVA SOCIAL */
+    .proof {
+      background: #ff9800;
+      padding: 8px;
+      font-weight: bold;
+      margin: 10px 0;
+      border-radius: 8px;
+    }
+
+    /* URGÊNCIA */
+    .urgency {
+      background: red;
+      padding: 10px;
+      font-weight: bold;
+      animation: blink 1s infinite;
+      margin: 15px 0;
+      border-radius: 8px;
+    }
+
+    @keyframes blink { 50% { opacity: 0.3; } }
+
+    /* BOTÃO */
+    .btn {
+      display: inline-block;
+      background: #25d366;
+      padding: 18px 30px;
+      font-size: 1.3em;
+      border-radius: 12px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1);} 
+      50% { transform: scale(1.12);} 
+      100% { transform: scale(1);} 
+    }
+
+    /* TIMER */
+    .timer {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    /* BENEFÍCIOS */
+    .benefits { margin-top: 15px; }
+    .benefits div { margin: 6px 0; }
+
+    /* CARROSSEL */
+    .carousel { overflow: hidden; margin-top: 25px; }
+
+    .carousel-track {
+      display: flex;
+      width: max-content;
+      animation: scroll 25s linear infinite;
+    }
+
+    .offer-card {
+      min-width: 220px;
+      margin: 0 10px;
+      background: white;
+      color: black;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .offer-card img { width: 100%; }
+
+    .offer-card p { padding: 10px; font-size: 0.9em; }
+
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+      100% { transform: translateX(-100%); }
+    }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* POPUP */
+    .popup {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background: white;
+      color: black;
+      padding: 10px;
+      border-radius: 10px;
+      font-size: 0.9em;
+      animation: fade 5s infinite;
+    }
+
+    @keyframes fade {
+      0% {opacity:0; transform:translateY(20px);} 
+      10% {opacity:1;} 
+      80% {opacity:1;} 
+      100% {opacity:0; transform:translateY(20px);} 
+    }
+
+    /* BOTÃO FLUTUANTE */
+    .float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      text-decoration: none;
+      font-size: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <img src="logo.png" class="logo">
+
+  <div class="proof">🔥 +347 PESSOAS JÁ ENTRARAM HOJE</div>
+
+  <h1>OFERTAS COM ATÉ 70% OFF</h1>
+  <p><strong style="font-size:1.3em; color:#ffeb3b;">EU ACHO PRA VOCÊ OS MAIORES DESCONTOS DE TODOS OS TEMPOS PRA TU ECONOMIZAR!</strong></p>
+
+  <div class="urgency">⚡ ÚLTIMAS VAGAS DISPONÍVEIS ⚡</div>
+
+  <a href="https://chat.whatsapp.com/Bcc2JPrQFtXFnBMz9dw4o7" class="btn">
+    👉 ENTRAR NO GRUPO AGORA
+  </a>
+
+  <div class="timer">⏳ Promoções acabam em: <span id="count">05:00</span></div>
+
+  <div class="benefits">
+    <div>✅ Amazon, Shopee e Mercado Livre</div>
+    <div>💰 Cupons secretos</div>
+    <div>⚡ Ofertas relâmpago</div>
+    <div>🎯 Todo dia</div>
+  </div>
+
+  <!-- CARROSSEL -->
+  <div class="carousel">
+    <div class="carousel-track">
+      <!-- PRIMEIRA LISTA -->
+      <div class="offer-card"><img src="oferta1.png"><p>🔥 Oferta imperdível</p></div>
+      <div class="offer-card"><img src="oferta2.png"><p>🔥 Super desconto</p></div>
+      <div class="offer-card"><img src="oferta3.png"><p>💥 Aproveite agora</p></div>
+      <div class="offer-card"><img src="oferta4.png"><p>💰 Preço baixo</p></div>
+      <div class="offer-card"><img src="oferta5.png"><p>🔥 Só hoje</p></div>
+      <div class="offer-card"><img src="oferta6.png"><p>⚡ Últimas unidades</p></div>
+      <div class="offer-card"><img src="oferta7.png"><p>💸 Barato demais</p></div>
+      <div class="offer-card"><img src="oferta8.png"><p>🔥 Desconto top</p></div>
+      <div class="offer-card"><img src="oferta9.png"><p>💥 Corre que acaba</p></div>
+      <div class="offer-card"><img src="oferta10.png"><p>💰 Oferta quente</p></div>
+      <div class="offer-card"><img src="oferta11.png"><p>🔥 Vale muito a pena</p></div>
+      <div class="offer-card"><img src="oferta12.png"><p>⚡ Promoção relâmpago</p></div>
+      <div class="offer-card"><img src="oferta13.png"><p>🔥 Imperdível</p></div>
+      <div class="offer-card"><img src="oferta14.png"><p>💥 Desconto gigante</p></div>
+      <div class="offer-card"><img src="oferta15.png"><p>💰 Preço mínimo</p></div>
+      <div class="offer-card"><img src="oferta16.png"><p>⚡ Só hoje</p></div>
+      <div class="offer-card"><img src="oferta17.png"><p>🔥 Oferta exclusiva</p></div>
+      <div class="offer-card"><img src="oferta18.png"><p>💸 Muito barato</p></div>
+      <div class="offer-card"><img src="oferta19.png"><p>💥 Últimas peças</p></div>
+      <div class="offer-card"><img src="oferta20.png"><p>🔥 Desconto absurdo</p></div>
+
+      <!-- DUPLICAÇÃO PARA LOOP PERFEITO -->
+      <div class="offer-card"><img src="oferta1.png"><p>🔥 Oferta imperdível</p></div>
+      <div class="offer-card"><img src="oferta2.png"><p>🔥 Super desconto</p></div>
+      <div class="offer-card"><img src="oferta3.png"><p>💥 Aproveite agora</p></div>
+      <div class="offer-card"><img src="oferta4.png"><p>💰 Preço baixo</p></div>
+      <div class="offer-card"><img src="oferta5.png"><p>🔥 Só hoje</p></div>
+      <div class="offer-card"><img src="oferta6.png"><p>⚡ Últimas unidades</p></div>
+      <div class="offer-card"><img src="oferta7.png"><p>💸 Barato demais</p></div>
+      <div class="offer-card"><img src="oferta8.png"><p>🔥 Desconto top</p></div>
+      <div class="offer-card"><img src="oferta9.png"><p>💥 Corre que acaba</p></div>
+      <div class="offer-card"><img src="oferta10.png"><p>💰 Oferta quente</p></div>
+      <div class="offer-card"><img src="oferta11.png"><p>🔥 Vale muito a pena</p></div>
+      <div class="offer-card"><img src="oferta12.png"><p>⚡ Promoção relâmpago</p></div>
+      <div class="offer-card"><img src="oferta13.png"><p>🔥 Imperdível</p></div>
+      <div class="offer-card"><img src="oferta14.png"><p>💥 Desconto gigante</p></div>
+      <div class="offer-card"><img src="oferta15.png"><p>💰 Preço mínimo</p></div>
+      <div class="offer-card"><img src="oferta16.png"><p>⚡ Só hoje</p></div>
+      <div class="offer-card"><img src="oferta17.png"><p>🔥 Oferta exclusiva</p></div>
+      <div class="offer-card"><img src="oferta18.png"><p>💸 Muito barato</p></div>
+      <div class="offer-card"><img src="oferta19.png"><p>💥 Últimas peças</p></div>
+      <div class="offer-card"><img src="oferta20.png"><p>🔥 Desconto absurdo</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="popup">👤 Maria acabou de entrar</div>
+
+<a href="https://chat.whatsapp.com/Bcc2JPrQFtXFnBMz9dw4o7" class="float">💬</a>
+
+<script>
+// TIMER
+let time = 300;
+setInterval(()=>{
+  let min = Math.floor(time/60);
+  let sec = time%60;
+  document.getElementById('count').innerText = `${min}:${sec<10?'0':''}${sec}`;
+  if(time>0) time--;
+},1000);
+</script>
+
+</body>
+</html>
